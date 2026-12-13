@@ -13,3 +13,16 @@
 .quickclosure .closepositive{color:#176b58;border-color:#95b9ac}
 .quickclosure .closenegative{color:#a24548;border-color:#cba2a3}
 @media(prefers-color-scheme:dark){.quickclosure .closepositive{color:#85d6bc;border-color:#507f73}.quickclosure .closenegative{color:#f4a1a1;border-color:#93646a}}
+
+/* v3.0 — compact SPER grid, independent Check-in, History actions */
+.quicktiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr}
+.quicktiles .tile,.quicktiles .tile[data-value="emotion"],.quicktiles .tile[data-value="reaction"]{grid-column:auto}
+.capturemodes{grid-template-columns:repeat(3,minmax(0,1fr))}
+.capturemodes button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:13px;padding:8px 3px;min-height:62px}
+.mcicon{width:20px;height:20px;vertical-align:middle;flex-shrink:0;display:inline-block}
+nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;padding:5px 2px}
+nav button .mcicon{width:19px;height:19px}.chip .mcicon,.consultflag .mcicon{width:15px;height:15px}
+.historyactions{margin-top:12px}.historyactions button{font-size:14px;padding:10px 6px}.historyfilters{gap:5px}.historyfilters button{font-size:13px;padding:8px 10px}
+.observedtext{white-space:pre-wrap;overflow-wrap:anywhere}.consultflag{font-size:13px;font-weight:650;color:var(--accent);margin:10px 0 0}.promptarea{min-height:280px;font:12px/1.5 ui-monospace,monospace}.recordcard h2{margin-top:13px}.recordcard .entry:last-of-type{padding-bottom:5px}
+.polarity button[data-value="positive"]:not(.selected){color:#176b58}.polarity button[data-value="negative"]:not(.selected){color:#a24548}
+@media(prefers-color-scheme:dark){.polarity button[data-value="positive"]:not(.selected){color:#85d6bc}.polarity button[data-value="negative"]:not(.selected){color:#f4a1a1}}
