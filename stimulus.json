@@ -1,0 +1,673 @@
+{
+  "format": "mindcapture-standard-catalog-v3",
+  "type": "stimulus",
+  "version": "3.0",
+  "items": [
+    {
+      "id": "mc21-context-01",
+      "type": "context",
+      "label": "Relațional și interpersonal",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-stimulus-01-negative",
+      "type": "stimulus",
+      "label": "Negativ",
+      "parent": "mc21-context-01",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-01-negative-01",
+      "type": "stimulus",
+      "label": "mă critică",
+      "parent": "mc21-stimulus-01-negative",
+      "description": "Apare o observație, o obiecție sau un comentariu formulat ca reproș la adresa ta sau a acțiunii tale. Spre deosebire de mă respinge, accentul cade pe evaluarea negativă a unui comportament, decizii sau rezultate, nu pe excluderea din relație.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-01-negative-02",
+      "type": "stimulus",
+      "label": "mă respinge",
+      "parent": "mc21-stimulus-01-negative",
+      "description": "Cealaltă persoană refuză, ignoră, evită sau închide o apropiere, cerere ori propunere din partea ta. Diferă de se răcește prin faptul că implică un refuz sau o excludere mai directă și vizibilă.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-01-negative-03",
+      "type": "stimulus",
+      "label": "se răcește",
+      "parent": "mc21-stimulus-01-negative",
+      "description": "Tonul, disponibilitatea sau atitudinea interlocutorului devin mai distante, mai scurte ori mai puțin călduroase față de nivelul obișnuit. Nu presupune neapărat un refuz explicit, ci o scădere vizibilă a deschiderii.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-01-negative-04",
+      "type": "stimulus",
+      "label": "mă pune într-o discuție tensionată",
+      "parent": "mc21-stimulus-01-negative",
+      "description": "Interacțiunea capătă un ton încordat, contradictoriu sau conflictual între părțile implicate. Accentul este pe dinamica tensionată a schimbului de replici, nu pe o singură critică izolată.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-01-positive",
+      "type": "stimulus",
+      "label": "Pozitiv",
+      "parent": "mc21-context-01",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-01-positive-01",
+      "type": "stimulus",
+      "label": "mă validează",
+      "parent": "mc21-stimulus-01-positive",
+      "description": "Cealaltă persoană confirmă că ceea ce spui, simți sau faci are sens, temei ori legitimitate. Spre deosebire de mă apreciază, vizează recunoașterea perspectivei sau trăirii tale, nu doar valoarea unui rezultat.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-01-positive-02",
+      "type": "stimulus",
+      "label": "mă apreciază",
+      "parent": "mc21-stimulus-01-positive",
+      "description": "Interlocutorul își exprimă recunoștința, mulțumirea sau recunoașterea față de un efort, o contribuție ori o calitate. Accentul este pe valorizarea aportului tău în situația respectivă.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-01-positive-03",
+      "type": "stimulus",
+      "label": "îmi vorbește deschis",
+      "parent": "mc21-stimulus-01-positive",
+      "description": "Persoana comunică direct, transparent și fără ocolișuri despre ce gândește, vrea sau observă. Spre deosebire de îmi oferă sprijin, descrie stilul clar de comunicare, nu neapărat un ajutor concret.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-01-positive-04",
+      "type": "stimulus",
+      "label": "îmi oferă sprijin",
+      "parent": "mc21-stimulus-01-positive",
+      "description": "Cealaltă persoană pune la dispoziție ajutor, disponibilitate, timp sau susținere practică ori morală. Accentul este pe oferta concretă de ajutor în raport cu o nevoie sau o situație.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-02",
+      "type": "context",
+      "label": "Sarcini, ritm și performanță",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-stimulus-02-negative",
+      "type": "stimulus",
+      "label": "Negativ",
+      "parent": "mc21-context-02",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-02-negative-01",
+      "type": "stimulus",
+      "label": "mă presează un termen",
+      "parent": "mc21-stimulus-02-negative",
+      "description": "Există o limită de timp apropiată sau o dată fixă care impune finalizarea unei activități. Spre deosebire de mi se impune un ritm greu, accentul este pe termenul limită, nu pe viteza continuă de lucru.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-02-negative-02",
+      "type": "stimulus",
+      "label": "mă blochează o sarcină",
+      "parent": "mc21-stimulus-02-negative",
+      "description": "O activitate nu poate avansa din cauza unui obstacol tehnic, lipsei de informații, decizii sau etape intermediare. Diferă de îmi scapă ceva prin faptul că execuția se oprește sau stagnează în fața unui punct de blocaj.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-02-negative-03",
+      "type": "stimulus",
+      "label": "îmi scapă ceva",
+      "parent": "mc21-stimulus-02-negative",
+      "description": "O informație, un detaliu, o etapă sau o cerință nu este prinsă sau este omisă în desfășurarea activității. Accentul este pe omiterea sau neobservarea unui element, nu pe un termen limită.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-02-negative-04",
+      "type": "stimulus",
+      "label": "mi se impune un ritm greu",
+      "parent": "mc21-stimulus-02-negative",
+      "description": "Cadența sau viteza cerută de activitate ori de context depășește ritmul tău obișnuit de lucru. Spre deosebire de mă presează un termen, vizează viteza de execuție pe parcurs, nu doar o scadență.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-02-positive",
+      "type": "stimulus",
+      "label": "Pozitiv",
+      "parent": "mc21-context-02",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-02-positive-01",
+      "type": "stimulus",
+      "label": "avansez curat",
+      "parent": "mc21-stimulus-02-positive",
+      "description": "Activitatea înaintează constant, ordonat și fără întreruperi majore. Spre deosebire de închid un lucru, descrie mersul progresiv al execuției, nu finalizarea unui punct.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-02-positive-02",
+      "type": "stimulus",
+      "label": "închid un lucru",
+      "parent": "mc21-stimulus-02-positive",
+      "description": "O sarcină, un subiect sau o etapă este dusă la capăt și marcată ca finalizată. Accentul cade pe încheierea unui element concret, nu pe desfășurarea continuă.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-02-positive-03",
+      "type": "stimulus",
+      "label": "îmi țin ritmul meu",
+      "parent": "mc21-stimulus-02-positive",
+      "description": "Lucrezi într-o cadență proprie, potrivită cu resursele și disponibilitatea ta din acel moment. Diferă de avansez curat prin faptul că pune accentul pe controlul cadenței personale.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-02-positive-04",
+      "type": "stimulus",
+      "label": "îmi iese bine ce fac",
+      "parent": "mc21-stimulus-02-positive",
+      "description": "Rezultatul obținut sau modul de execuție corespunde criteriilor tale de reușită în acea activitate. Accentul este pe calitatea execuției sau a rezultatului punctual.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-03",
+      "type": "context",
+      "label": "Mediu și deplasare",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-stimulus-03-negative",
+      "type": "stimulus",
+      "label": "Negativ",
+      "parent": "mc21-context-03",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-03-negative-01",
+      "type": "stimulus",
+      "label": "mă blochează traficul",
+      "parent": "mc21-stimulus-03-negative",
+      "description": "Circulația este oprită sau încetinită semnificativ pe ruta pe care te deplasezi. Spre deosebire de mă înghesuie aglomerația, vizează fluxul de deplasare în trafic, nu densitatea persoanelor din jur.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-03-negative-02",
+      "type": "stimulus",
+      "label": "mă înghesuie aglomerația",
+      "parent": "mc21-stimulus-03-negative",
+      "description": "În spațiul în care te afli sunt multe persoane, reducând spațiul liber sau libertatea de mișcare. Accentul este pe prezența densă a oamenilor în proximitate.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-03-negative-03",
+      "type": "stimulus",
+      "label": "îmi cade greu mediul",
+      "parent": "mc21-stimulus-03-negative",
+      "description": "Condițiile generale ale spațiului (lumină, aer, temperatură, atmosferă sau configurația locului) sunt resimțite ca solicitante. Este o categorie mai largă decât mă deranjează zgomotul, incluzând factori de mediu dincolo de sunet.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-03-negative-04",
+      "type": "stimulus",
+      "label": "mă deranjează zgomotul",
+      "parent": "mc21-stimulus-03-negative",
+      "description": "Sunetele din jur au un volum, o frecvență sau o repetitivitate care incomodează în acel spațiu. Vizează strict componenta auditivă a mediului.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-03-positive",
+      "type": "stimulus",
+      "label": "Pozitiv",
+      "parent": "mc21-context-03",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-03-positive-01",
+      "type": "stimulus",
+      "label": "am drum liber",
+      "parent": "mc21-stimulus-03-positive",
+      "description": "Ruta de deplasare este degajată, permițând înaintarea fără opriri sau blocaje de trafic. Spre deosebire de am liniște în jur, se referă la fluiditatea traseului.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-03-positive-02",
+      "type": "stimulus",
+      "label": "am liniște în jur",
+      "parent": "mc21-stimulus-03-positive",
+      "description": "Nivelul sonor și agitația din mediul apropiat sunt reduse sau absente. Accentul cade pe absența zgomotului și a agitației ambientale.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-03-positive-03",
+      "type": "stimulus",
+      "label": "am ordine în spațiu",
+      "parent": "mc21-stimulus-03-positive",
+      "description": "Obiectele și elementele din locul în care te afli sunt aranjate, organizate sau aerisite. Spre deosebire de am liniște în jur, vizează organizarea fizică a spațiului, nu nivelul de sunet.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-03-positive-04",
+      "type": "stimulus",
+      "label": "mă simt bine în loc",
+      "parent": "mc21-stimulus-03-positive",
+      "description": "Spațiul și contextul fizic în care te afli oferă o stare generală plăcută și confortabilă. Este o etichetă de ansamblu asupra locului, distinctă de un singur factor precum ordinea sau liniștea.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-04",
+      "type": "context",
+      "label": "Structură, timp și tranziții",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-stimulus-04-negative",
+      "type": "stimulus",
+      "label": "Negativ",
+      "parent": "mc21-context-04",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-04-negative-01",
+      "type": "stimulus",
+      "label": "mi se schimbă brusc planul",
+      "parent": "mc21-stimulus-04-negative",
+      "description": "Programul, ordinea activităților sau o intenție stabilită anterior se modifică fără pregătire prealabilă. Spre deosebire de e ambiguu / neclar (la nivel de percepție), aici este vorba despre modificarea neașteptată a unui plan existent.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-04-negative-02",
+      "type": "stimulus",
+      "label": "stau în incertitudine",
+      "parent": "mc21-stimulus-04-negative",
+      "description": "Nu există o confirmare sau o direcție clară despre cum va evolua o situație ori o decizie. Accentul este pe lipsa unui răspuns sau a unui deznodământ cunoscut în acel moment.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-04-negative-03",
+      "type": "stimulus",
+      "label": "am un gol de timp",
+      "parent": "mc21-stimulus-04-negative",
+      "description": "Apare un interval de timp neocupat, fără o activitate desemnată între două momente. Diferă de n-am un reper clar prin faptul că indică un interval liber neacoperit, nu lipsa unui punct de orientare.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-04-negative-04",
+      "type": "stimulus",
+      "label": "n-am un reper clar",
+      "parent": "mc21-stimulus-04-negative",
+      "description": "Lipsește un punct de sprijin, o ancoră sau un criteriu de orientare pentru ce urmează să faci. Accentul cade pe absența reperului de organizare sau orientare.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-04-positive",
+      "type": "stimulus",
+      "label": "Pozitiv",
+      "parent": "mc21-context-04",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-04-positive-01",
+      "type": "stimulus",
+      "label": "am un plan clar",
+      "parent": "mc21-stimulus-04-positive",
+      "description": "Etapele, ordinea sau acțiunile următoare sunt stabilite și ușor de urmărit. Spre deosebire de am un reper bun, descrie o succesiune sau o organizare explicită a pașilor.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-04-positive-02",
+      "type": "stimulus",
+      "label": "trec lin dintr-un moment în altul",
+      "parent": "mc21-stimulus-04-positive",
+      "description": "Schimbarea de la o activitate, stare sau etapă la alta se produce fără rupturi bruște. Accentul este pe continuitatea și ușurința tranziției.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-04-positive-03",
+      "type": "stimulus",
+      "label": "am timp liber așezat",
+      "parent": "mc21-stimulus-04-positive",
+      "description": "Există un interval de timp liber care se potrivește bine cu programul și nevoile momentului. Diferă de am un gol de timp prin faptul că intervalul liber este integrat armonios, nu trăit ca lipsă de ocupare.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-04-positive-04",
+      "type": "stimulus",
+      "label": "am un reper bun",
+      "parent": "mc21-stimulus-04-positive",
+      "description": "Există un punct de orientare, o regulă sau o ancoră clară care ajută la organizarea momentului. Accentul este pe existența unui punct de sprijin util.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-05",
+      "type": "context",
+      "label": "Reguli, limite și autonomie",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-stimulus-05-negative",
+      "type": "stimulus",
+      "label": "Negativ",
+      "parent": "mc21-context-05",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-05-negative-01",
+      "type": "stimulus",
+      "label": "îmi încalcă cineva o limită",
+      "parent": "mc21-stimulus-05-negative",
+      "description": "O altă persoană depășește o graniță personală, de spațiu, de timp sau de interacțiune. Spre deosebire de apare o regulă nedreaptă, vizează o limită proprie în raport cu o acțiune sau o prezență, nu o regulă formală ori generală.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-05-negative-02",
+      "type": "stimulus",
+      "label": "apare o regulă nedreaptă",
+      "parent": "mc21-stimulus-05-negative",
+      "description": "Se aplică sau se instituie o normă, cerință ori condiție considerată inechitabilă sau lipsită de echilibru. Accentul cade pe regula în sine, nu pe o limită personală încălcată punctual.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-05-negative-03",
+      "type": "stimulus",
+      "label": "îmi scade autonomia",
+      "parent": "mc21-stimulus-05-negative",
+      "description": "Spațiul de decizie proprie, independența sau marja de alegere se restrâng în situația dată. Diferă de sunt forțat să cedez prin faptul că poate fi o reducere graduală sau contextuală a libertății de acțiune.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-05-negative-04",
+      "type": "stimulus",
+      "label": "sunt forțat să cedez",
+      "parent": "mc21-stimulus-05-negative",
+      "description": "Se exercită o presiune sau o constrângere care te determină să renunți la poziția, cererea sau opțiunea ta. Accentul este pe constrângerea de a ceda într-un punct anume.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-05-positive",
+      "type": "stimulus",
+      "label": "Pozitiv",
+      "parent": "mc21-context-05",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-05-positive-01",
+      "type": "stimulus",
+      "label": "îmi păstrez autonomia",
+      "parent": "mc21-stimulus-05-positive",
+      "description": "Îți menții libertatea de a decide și de a acționa pe cont propriu în situația respectivă. Spre deosebire de aleg eu cum fac, vizează menținerea independenței de acțiune în context.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-05-positive-02",
+      "type": "stimulus",
+      "label": "regula e clară",
+      "parent": "mc21-stimulus-05-positive",
+      "description": "Normele, condițiile sau așteptările aplicabile sunt formulate explicit și fără ambiguități. Accentul cade pe limpezimea regulii, nu pe corectitudinea ei morală sau practică.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-05-positive-03",
+      "type": "stimulus",
+      "label": "regula e corectă",
+      "parent": "mc21-stimulus-05-positive",
+      "description": "Norma sau cerința din context este percepută ca echitabilă, proporțională și bine întemeiată. Vizează calitatea de echitate a regulii, spre deosebire de simpla ei claritate.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-05-positive-04",
+      "type": "stimulus",
+      "label": "aleg eu cum fac",
+      "parent": "mc21-stimulus-05-positive",
+      "description": "Decizia privind metoda, modul de lucru sau desfășurarea îți aparține direct. Accentul este pe opțiunea personală asupra modului de realizare.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-06",
+      "type": "context",
+      "label": "Intern / somatic și cognitiv",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-stimulus-06-negative",
+      "type": "stimulus",
+      "label": "Negativ",
+      "parent": "mc21-context-06",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-06-negative-01",
+      "type": "stimulus",
+      "label": "sunt obosit fizic",
+      "parent": "mc21-stimulus-06-negative",
+      "description": "Corpul transmite semnale de epuizare fizică, scădere a energiei corporale sau nevoie de refacere. Spre deosebire de am tensiune în corp, descrie nivelul general de oboseală fizică, nu o încordare musculară sau somatică localizată.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-06-negative-02",
+      "type": "stimulus",
+      "label": "am tensiune în corp",
+      "parent": "mc21-stimulus-06-negative",
+      "description": "Se resimte încordare, contractură, strângere sau disconfort fizic la nivel corporal. Accentul este pe senzația de încordare fizică, distinctă de oboseala generală.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-06-negative-03",
+      "type": "stimulus",
+      "label": "îmi vine un gând apăsător",
+      "parent": "mc21-stimulus-06-negative",
+      "description": "Apare în minte o idee, o preocupare sau un scenariu care îngreunează starea de moment. Diferă de îmi vine o amintire grea prin faptul că vizează un gând sau o preocupare, nu evocarea unui episod trecut.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-06-negative-04",
+      "type": "stimulus",
+      "label": "îmi vine o amintire grea",
+      "parent": "mc21-stimulus-06-negative",
+      "description": "Revine în atenție o întâmplare sau o experiență trecută cu încărcătură dificilă. Accentul este pe reactivarea unei amintiri, nu pe un gând nou sau o anticipare.",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-stimulus-06-positive",
+      "type": "stimulus",
+      "label": "Pozitiv",
+      "parent": "mc21-context-06",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-06-positive-01",
+      "type": "stimulus",
+      "label": "am energie în corp",
+      "parent": "mc21-stimulus-06-positive",
+      "description": "Există disponibilitate fizică, vigoare și resurse corporale active. Spre deosebire de mă simt odihnit, indică energia disponibilă pentru acțiune, nu doar starea de recuperare după repaus.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-06-positive-02",
+      "type": "stimulus",
+      "label": "am claritate mentală",
+      "parent": "mc21-stimulus-06-positive",
+      "description": "Gândirea este limpede, coerentă și ușor de focalizat în acel moment. Accentul este pe limpezimea cognitivă, distinctă de energia fizică.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-06-positive-03",
+      "type": "stimulus",
+      "label": "mă simt odihnit",
+      "parent": "mc21-stimulus-06-positive",
+      "description": "Starea de refacere după somn sau pauză este resimțită la nivel fizic și general. Vizează efectul de recuperare, spre deosebire de am energie în corp care subliniază disponibilitatea activă.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-stimulus-06-positive-04",
+      "type": "stimulus",
+      "label": "îmi vine o idee deblocantă",
+      "parent": "mc21-stimulus-06-positive",
+      "description": "Apare o soluție, o perspectivă sau o legătură mentală care ajută la depășirea unui impas. Accentul este pe apariția unei idei utile care deschide o variantă de acțiune.",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    }
+  ]
+}

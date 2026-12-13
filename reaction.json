@@ -1,0 +1,193 @@
+{
+  "format": "mindcapture-standard-catalog-v3",
+  "type": "reaction",
+  "version": "3.0",
+  "items": [
+    {
+      "id": "mc21-context-01",
+      "type": "context",
+      "label": "Relațional și interpersonal",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-reaction-01-negative",
+      "type": "reaction",
+      "label": "Negativ",
+      "parent": "mc21-context-01",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-reaction-01-positive",
+      "type": "reaction",
+      "label": "Pozitiv",
+      "parent": "mc21-context-01",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-02",
+      "type": "context",
+      "label": "Sarcini, ritm și performanță",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-reaction-02-negative",
+      "type": "reaction",
+      "label": "Negativ",
+      "parent": "mc21-context-02",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-reaction-02-positive",
+      "type": "reaction",
+      "label": "Pozitiv",
+      "parent": "mc21-context-02",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-03",
+      "type": "context",
+      "label": "Mediu și deplasare",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-reaction-03-negative",
+      "type": "reaction",
+      "label": "Negativ",
+      "parent": "mc21-context-03",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-reaction-03-positive",
+      "type": "reaction",
+      "label": "Pozitiv",
+      "parent": "mc21-context-03",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-04",
+      "type": "context",
+      "label": "Structură, timp și tranziții",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-reaction-04-negative",
+      "type": "reaction",
+      "label": "Negativ",
+      "parent": "mc21-context-04",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-reaction-04-positive",
+      "type": "reaction",
+      "label": "Pozitiv",
+      "parent": "mc21-context-04",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-05",
+      "type": "context",
+      "label": "Reguli, limite și autonomie",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-reaction-05-negative",
+      "type": "reaction",
+      "label": "Negativ",
+      "parent": "mc21-context-05",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-reaction-05-positive",
+      "type": "reaction",
+      "label": "Pozitiv",
+      "parent": "mc21-context-05",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-context-06",
+      "type": "context",
+      "label": "Intern / somatic și cognitiv",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-reaction-06-negative",
+      "type": "reaction",
+      "label": "Negativ",
+      "parent": "mc21-context-06",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-reaction-06-positive",
+      "type": "reaction",
+      "label": "Pozitiv",
+      "parent": "mc21-context-06",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "role": "polarity",
+      "polarity": "positive"
+    }
+  ]
+}

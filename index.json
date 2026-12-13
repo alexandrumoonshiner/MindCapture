@@ -1,0 +1,26 @@
+{
+  "format": "mindcapture-catalog-index-v3",
+  "distributionVersion": "3.0",
+  "catalogs": {
+    "stimulus": {
+      "version": "3.0",
+      "file": "stimulus.json"
+    },
+    "perception": {
+      "version": "3.0",
+      "file": "perception.json"
+    },
+    "emotion": {
+      "version": "3.0",
+      "file": "emotion.json"
+    },
+    "reaction": {
+      "version": "3.0",
+      "file": "reaction.json"
+    },
+    "intervention": {
+      "version": "3.0",
+      "file": "intervention.json"
+    }
+  }
+}

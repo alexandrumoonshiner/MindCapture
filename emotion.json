@@ -1,0 +1,726 @@
+{
+  "format": "mindcapture-standard-catalog-v3",
+  "type": "emotion",
+  "version": "3.0",
+  "items": [
+    {
+      "id": "gem-061",
+      "type": "emotion",
+      "label": "Furios",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "gem-062",
+      "type": "emotion",
+      "label": "Frustrat",
+      "parent": "gem-061",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-063",
+      "type": "emotion",
+      "label": "Iritat",
+      "parent": "gem-062",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-064",
+      "type": "emotion",
+      "label": "Înfuriat",
+      "parent": "gem-062",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-065",
+      "type": "emotion",
+      "label": "Resentimentar",
+      "parent": "gem-061",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-066",
+      "type": "emotion",
+      "label": "Gelos",
+      "parent": "gem-065",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-067",
+      "type": "emotion",
+      "label": "Trădat",
+      "parent": "gem-065",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-068",
+      "type": "emotion",
+      "label": "Critic",
+      "parent": "gem-061",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-069",
+      "type": "emotion",
+      "label": "Sceptic",
+      "parent": "gem-068",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-070",
+      "type": "emotion",
+      "label": "Disprețuitor",
+      "parent": "gem-068",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-071",
+      "type": "emotion",
+      "label": "Agresiv",
+      "parent": "gem-061",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-072",
+      "type": "emotion",
+      "label": "Provocat",
+      "parent": "gem-071",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-073",
+      "type": "emotion",
+      "label": "Ostil",
+      "parent": "gem-071",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-074",
+      "type": "emotion",
+      "label": "Rău (Disconfort / Apăsare)",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "gem-075",
+      "type": "emotion",
+      "label": "Stresat",
+      "parent": "gem-074",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-076",
+      "type": "emotion",
+      "label": "Copleșit",
+      "parent": "gem-075",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-077",
+      "type": "emotion",
+      "label": "Sub presiune",
+      "parent": "gem-075",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-078",
+      "type": "emotion",
+      "label": "Plictisit",
+      "parent": "gem-074",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-079",
+      "type": "emotion",
+      "label": "Apatic",
+      "parent": "gem-078",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-080",
+      "type": "emotion",
+      "label": "Indiferent",
+      "parent": "gem-078",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-081",
+      "type": "emotion",
+      "label": "Obosit",
+      "parent": "gem-074",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-082",
+      "type": "emotion",
+      "label": "Epuizat",
+      "parent": "gem-081",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-083",
+      "type": "emotion",
+      "label": "Fără energie",
+      "parent": "gem-081",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-084",
+      "type": "emotion",
+      "label": "Ocupat",
+      "parent": "gem-074",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-085",
+      "type": "emotion",
+      "label": "Grăbit",
+      "parent": "gem-084",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-086",
+      "type": "emotion",
+      "label": "Încărcat",
+      "parent": "gem-084",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-087",
+      "type": "emotion",
+      "label": "Frică",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "gem-088",
+      "type": "emotion",
+      "label": "Anxios",
+      "parent": "gem-087",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-089",
+      "type": "emotion",
+      "label": "Îngrijorat",
+      "parent": "gem-088",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-090",
+      "type": "emotion",
+      "label": "Neliniștit",
+      "parent": "gem-088",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-091",
+      "type": "emotion",
+      "label": "Nesigur",
+      "parent": "gem-087",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-092",
+      "type": "emotion",
+      "label": "Inadecvat",
+      "parent": "gem-091",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-093",
+      "type": "emotion",
+      "label": "Inferior",
+      "parent": "gem-091",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-094",
+      "type": "emotion",
+      "label": "Speriat",
+      "parent": "gem-087",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-095",
+      "type": "emotion",
+      "label": "Înspăimântat",
+      "parent": "gem-094",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-096",
+      "type": "emotion",
+      "label": "Panicat",
+      "parent": "gem-094",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-097",
+      "type": "emotion",
+      "label": "Amenințat",
+      "parent": "gem-087",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-098",
+      "type": "emotion",
+      "label": "Expus",
+      "parent": "gem-097",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-099",
+      "type": "emotion",
+      "label": "Vulnerabil",
+      "parent": "gem-097",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-100",
+      "type": "emotion",
+      "label": "Trist",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "gem-101",
+      "type": "emotion",
+      "label": "Dezamăgit",
+      "parent": "gem-100",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-102",
+      "type": "emotion",
+      "label": "Descurajat",
+      "parent": "gem-101",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-103",
+      "type": "emotion",
+      "label": "Neputincios",
+      "parent": "gem-101",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-104",
+      "type": "emotion",
+      "label": "Singur",
+      "parent": "gem-100",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-105",
+      "type": "emotion",
+      "label": "Izolat",
+      "parent": "gem-104",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-106",
+      "type": "emotion",
+      "label": "Abandonat",
+      "parent": "gem-104",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-107",
+      "type": "emotion",
+      "label": "Vinovat",
+      "parent": "gem-100",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-108",
+      "type": "emotion",
+      "label": "Rușinat",
+      "parent": "gem-107",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-109",
+      "type": "emotion",
+      "label": "Stânjenit",
+      "parent": "gem-107",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-110",
+      "type": "emotion",
+      "label": "Deprimat",
+      "parent": "gem-100",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-111",
+      "type": "emotion",
+      "label": "Gol",
+      "parent": "gem-110",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-112",
+      "type": "emotion",
+      "label": "Fără speranță",
+      "parent": "gem-110",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-113",
+      "type": "emotion",
+      "label": "Dezgustat",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "gem-114",
+      "type": "emotion",
+      "label": "Dezaprobator",
+      "parent": "gem-113",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-115",
+      "type": "emotion",
+      "label": "Judecător",
+      "parent": "gem-114",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-116",
+      "type": "emotion",
+      "label": "Dezamăgit de ceilalți",
+      "parent": "gem-114",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-117",
+      "type": "emotion",
+      "label": "Respingător",
+      "parent": "gem-113",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-118",
+      "type": "emotion",
+      "label": "Sătul",
+      "parent": "gem-117",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-119",
+      "type": "emotion",
+      "label": "Retras",
+      "parent": "gem-117",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-120",
+      "type": "emotion",
+      "label": "Surprins",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-121",
+      "type": "emotion",
+      "label": "Șocat",
+      "parent": "gem-120",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "gem-122",
+      "type": "emotion",
+      "label": "Luat prin surprindere",
+      "parent": "gem-121",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-123",
+      "type": "emotion",
+      "label": "Confuz",
+      "parent": "gem-121",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-124",
+      "type": "emotion",
+      "label": "Uimit",
+      "parent": "gem-120",
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "gem-125",
+      "type": "emotion",
+      "label": "Impresionat",
+      "parent": "gem-124",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-126",
+      "type": "emotion",
+      "label": "Curios",
+      "parent": "gem-124",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-127",
+      "type": "emotion",
+      "label": "Fericit",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "gem-128",
+      "type": "emotion",
+      "label": "Liniștit",
+      "parent": "gem-127",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-129",
+      "type": "emotion",
+      "label": "Ușurat",
+      "parent": "gem-128",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-130",
+      "type": "emotion",
+      "label": "Mulțumit",
+      "parent": "gem-128",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-131",
+      "type": "emotion",
+      "label": "Entuziast",
+      "parent": "gem-127",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-132",
+      "type": "emotion",
+      "label": "Energic",
+      "parent": "gem-131",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-133",
+      "type": "emotion",
+      "label": "Motivat",
+      "parent": "gem-131",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-134",
+      "type": "emotion",
+      "label": "Mândru",
+      "parent": "gem-127",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-135",
+      "type": "emotion",
+      "label": "Încrezător",
+      "parent": "gem-134",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-136",
+      "type": "emotion",
+      "label": "Valoroas",
+      "parent": "gem-134",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-137",
+      "type": "emotion",
+      "label": "Amuzat",
+      "parent": "gem-127",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-138",
+      "type": "emotion",
+      "label": "Jucăuș",
+      "parent": "gem-137",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "gem-139",
+      "type": "emotion",
+      "label": "Relaxat",
+      "parent": "gem-137",
+      "description": "",
+      "rank": {},
+      "archived": false
+    }
+  ]
+}
