@@ -26,3 +26,31 @@ nav button .mcicon{width:19px;height:19px}.chip .mcicon,.consultflag .mcicon{wid
 .observedtext{white-space:pre-wrap;overflow-wrap:anywhere}.consultflag{font-size:13px;font-weight:650;color:var(--accent);margin:10px 0 0}.promptarea{min-height:280px;font:12px/1.5 ui-monospace,monospace}.recordcard h2{margin-top:13px}.recordcard .entry:last-of-type{padding-bottom:5px}
 .polarity button[data-value="positive"]:not(.selected){color:#176b58}.polarity button[data-value="negative"]:not(.selected){color:#a24548}
 @media(prefers-color-scheme:dark){.polarity button[data-value="positive"]:not(.selected){color:#85d6bc}.polarity button[data-value="negative"]:not(.selected){color:#f4a1a1}}
+
+/* v4.0 – contextual check-in, segmented seven-position meter */
+:root{--positive:#15733d;--negative:#b32630}
+.poltext.positive,.context-result.positive{color:var(--positive)}
+.poltext.negative,.context-result.negative{color:var(--negative)}
+.polarity button[data-value="positive"]:not(.selected),.quickclosure .closepositive{color:var(--positive)}
+.polarity button[data-value="negative"]:not(.selected),.quickclosure .closenegative{color:var(--negative)}
+.quicktiles .tile small{font-size:12px;line-height:1.2;color:var(--muted);max-width:100%;font-weight:500}
+.quicktiles .tile{min-height:100px}
+.vu-legend{display:flex;justify-content:space-between;font-size:12px;font-weight:650;color:var(--muted);padding:0 6px;margin:4px 0 8px}
+.context-grid{display:grid;gap:6px}
+.context-row{display:flex;align-items:center;gap:10px;min-height:60px;padding:5px 10px;background:linear-gradient(150deg,#fff,#eaf1f8);border:1px solid #c8d4e1;box-shadow:inset 0 1px 1px #fff,0 2px 3px #29496717;border-radius:15px}
+.context-label{flex:0 0 34%;font-size:13px;font-weight:700;overflow-wrap:anywhere;line-height:1.15;min-width:0}
+.vu-meter{min-width:0;position:relative;display:flex;align-items:center;padding:0 8px;min-height:44px}
+.vu-slider{flex:1;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.vu-slider:focus-visible{outline:2px solid var(--accent);border-radius:8px}
+.vu-track{position:relative;width:100%;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;align-items:center;height:25px;padding:0}
+.vu-led{height:20px;display:block;border-radius:4px;box-shadow:inset 0 1px 2px #ffffff55,0 1px 2px #14283a22;opacity:.76}
+.led0{background:#a51d2d}.led1{background:#d54c4b}.led2{background:#ed9690}.led3{background:#a9b5be}.led4{background:#99cf9e}.led5{background:#48a96b}.led6{background:#16743d}
+.vu-current{opacity:1;outline:2px solid var(--ink);outline-offset:1px}
+.vu-thumb{position:absolute;pointer-events:none;top:50%;left:var(--pos);transform:translate(-50%,-50%);height:34px;width:9px;border-radius:5px;background:linear-gradient(90deg,#d9e3eb,#fff,#c1cdd8);border:1px solid #637789;box-shadow:0 2px 4px #14283a55}
+.vu-static{max-width:260px;min-height:36px;padding:0 3px}.vu-static .vu-thumb{display:none}.vu-static .vu-led:not(.vu-current){opacity:.42}
+.context-manage{margin-top:10px}.context-help{font-size:12px;margin:4px 0 0}
+@media(prefers-color-scheme:dark){:root{--positive:#8cdfa4;--negative:#ffa5a5}.context-row{background:linear-gradient(150deg,#34485c,#25364a);border-color:#465a70;box-shadow:inset 0 1px 1px #ffffff12,0 2px 3px #0003}}
+.vu-legend{margin-left:calc(34% + 15px);padding-right:10px;padding-left:4px}
+.polarity button[data-value="positive"].selected,.polarity button[data-value="negative"].selected{background:var(--pale);border-color:currentColor;box-shadow:inset 0 1px 2px #14283a12}
+.polarity button[data-value="positive"].selected{color:var(--positive)}
+.polarity button[data-value="negative"].selected{color:var(--negative)}
