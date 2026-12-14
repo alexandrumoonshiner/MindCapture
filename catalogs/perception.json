@@ -1,0 +1,567 @@
+{
+  "format": "mindcapture-standard-catalog-v3",
+  "type": "perception",
+  "version": "3.0",
+  "items": [
+    {
+      "id": "mc21-perception-negative",
+      "type": "perception",
+      "label": "Negativă",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "negative"
+    },
+    {
+      "id": "mc21-perception-negative-01",
+      "type": "perception",
+      "label": "Siguranță",
+      "parent": "mc21-perception-negative",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-01-01",
+      "type": "perception",
+      "label": "sunt în pericol",
+      "parent": "mc21-perception-negative-01",
+      "description": "Citești situația ca pe o amenințare directă la adresa integrității sau stabilității tale. Spre deosebire de sunt vulnerabil, exprimă o evaluare mai acută de amenințare iminentă sau gravă.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-01-02",
+      "type": "perception",
+      "label": "sunt în risc",
+      "parent": "mc21-perception-negative-01",
+      "description": "Interpretezi contextul ca purtând posibilitatea unui prejudiciu sau a unei pierderi, chiar dacă nu s-a produs încă. Accentul este pe probabilitatea unui efect nefavorabil.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-01-03",
+      "type": "perception",
+      "label": "trebuie să mă apăr",
+      "parent": "mc21-perception-negative-01",
+      "description": "Simți că situația cere o poziție defensivă sau de protecție împotriva a ceea ce se întâmplă. Diferă de sunt în risc prin faptul că include urgența unei contramăsuri de apărare.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-01-04",
+      "type": "perception",
+      "label": "sunt vulnerabil",
+      "parent": "mc21-perception-negative-01",
+      "description": "Te percepi expus, descoperit sau mai puțin protejat în fața contextului actual. Accentul este pe gradul de expunere personală, fără a presupune neapărat un atac direct.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-02",
+      "type": "perception",
+      "label": "Dreptate și Respect",
+      "parent": "mc21-perception-negative",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-02-01",
+      "type": "perception",
+      "label": "mi se face o nedreptate",
+      "parent": "mc21-perception-negative-02",
+      "description": "Citești situația ca pe o încălcare a echității sau a tratamentului corect cuvenit. Spre deosebire de mi se încalcă limita, vizează raportul de corectitudine/echitate, nu o graniță personală.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-02-02",
+      "type": "perception",
+      "label": "mi se încalcă limita",
+      "parent": "mc21-perception-negative-02",
+      "description": "Interpretezi ce se întâmplă ca pe o trecere peste o limită proprie pe care o consideri necesară. Accentul este pe depășirea unei limite personale.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-02-03",
+      "type": "perception",
+      "label": "sunt tratat incorect",
+      "parent": "mc21-perception-negative-02",
+      "description": "Simți că modul în care ești abordat sau evaluat nu respectă un standard corect. Este apropiată de mi se face o nedreptate, dar pune accentul pe felul în care ești tratat concret în interacțiune.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-02-04",
+      "type": "perception",
+      "label": "nu sunt respectat",
+      "parent": "mc21-perception-negative-02",
+      "description": "Citești atitudinea din context ca lipsită de considerație față de persoana sau poziția ta. Accentul este pe lipsa de respect resimțită, spre deosebire de incorectitudinea unei reguli sau decizii.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-03",
+      "type": "perception",
+      "label": "Pierdere și Câștig",
+      "parent": "mc21-perception-negative",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-03-01",
+      "type": "perception",
+      "label": "pierd timp",
+      "parent": "mc21-perception-negative-03",
+      "description": "Interpretezi situația ca pe o risipă sau o scădere a timpului tău util. Spre deosebire de pierd energie, vizează resursa de timp, nu resursa fizică sau psihică.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-03-02",
+      "type": "perception",
+      "label": "pierd energie",
+      "parent": "mc21-perception-negative-03",
+      "description": "Citești contextul ca pe o diminuare a rezervei tale de energie. Accentul este pe consumul de resursă energetică.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-03-03",
+      "type": "perception",
+      "label": "pierd o resursă",
+      "parent": "mc21-perception-negative-03",
+      "description": "Simți că se diminuează sau se duce un mijloc, un sprijin ori un element util de care dispuneai. Este o categorie mai largă decât pierd timp sau pierd energie.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-03-04",
+      "type": "perception",
+      "label": "pierd o miză",
+      "parent": "mc21-perception-negative-03",
+      "description": "Interpretezi situația ca pe diminuarea sau ratarea unui avantaj, obiectiv ori câștig potențial. Accentul este pe miza sau beneficiul aflat în joc.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-04",
+      "type": "perception",
+      "label": "Control",
+      "parent": "mc21-perception-negative",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-04-01",
+      "type": "perception",
+      "label": "sunt blocat",
+      "parent": "mc21-perception-negative-04",
+      "description": "Simți că nu poți înainta sau că ești oprit în fața unui obstacol. Spre deosebire de nu am control, accentul cade pe oprirea sau împiedicarea mișcării/progresului.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-04-02",
+      "type": "perception",
+      "label": "nu am control",
+      "parent": "mc21-perception-negative-04",
+      "description": "Interpretezi situația ca aflându-se în afara pârghiilor tale de influență sau reglare. Este o formulare mai generală decât sunt blocat.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-04-03",
+      "type": "perception",
+      "label": "n-am pârghii aici",
+      "parent": "mc21-perception-negative-04",
+      "description": "Citești contextul ca lipsindu-te de instrumente sau puncte de influență reale în acel loc/moment. Accentul este pe absența mijloacelor concrete de a influența lucrurile.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-04-04",
+      "type": "perception",
+      "label": "sunt prins la mijloc",
+      "parent": "mc21-perception-negative-04",
+      "description": "Te percepi aflat între două presiuni, tabere sau cerințe opuse care îți limitează mișcarea. Diferă de sunt blocat prin faptul că implică o tensiune între două direcții sau părți.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-05",
+      "type": "perception",
+      "label": "Apartenență",
+      "parent": "mc21-perception-negative",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-05-01",
+      "type": "perception",
+      "label": "sunt respins",
+      "parent": "mc21-perception-negative-05",
+      "description": "Citești atitudinea din context ca pe o îndepărtare sau un refuz al prezenței ori aportului tău. Spre deosebire de sunt lăsat pe dinafară, implică mai frecvent un semnal activ de respingere.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-05-02",
+      "type": "perception",
+      "label": "sunt exclus",
+      "parent": "mc21-perception-negative-05",
+      "description": "Interpretezi situația ca pe o ținere în afara grupului, a deciziei sau a cercului respectiv. Accentul este pe poziția în afara unui cadru comun.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-05-03",
+      "type": "perception",
+      "label": "sunt judecat prost",
+      "parent": "mc21-perception-negative-05",
+      "description": "Simți că ceilalți îți formează o părere nefavorabilă sau critică despre tine. Diferă de sunt respins prin faptul că vizează evaluarea negativă atribuită celorlalți, nu doar refuzul.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-05-04",
+      "type": "perception",
+      "label": "sunt lăsat pe dinafară",
+      "parent": "mc21-perception-negative-05",
+      "description": "Te percepi neinclus într-o activitate, discuție sau informație împărtășită de ceilalți. Accentul este pe neparticiparea la ceea ce se întâmplă în jur.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-06",
+      "type": "perception",
+      "label": "Noutate",
+      "parent": "mc21-perception-negative",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-06-01",
+      "type": "perception",
+      "label": "e ambiguu",
+      "parent": "mc21-perception-negative-06",
+      "description": "Citești situația ca având mai multe sensuri posibile sau semnale neclare. Spre deosebire de e imprevizibil, vizează neclaritatea semnificației, nu neapărat caracterul neașteptat.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-06-02",
+      "type": "perception",
+      "label": "e neclar",
+      "parent": "mc21-perception-negative-06",
+      "description": "Interpretezi informațiile sau elementele din context ca fiind difuze, incomplete ori greu de deslușit. Este o etichetă apropiată de e ambiguu, axată pe lipsa de limpezime a datelor.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-06-03",
+      "type": "perception",
+      "label": "e imprevizibil",
+      "parent": "mc21-perception-negative-06",
+      "description": "Simți că evoluția situației nu poate fi anticipată cu ușurință dinainte. Accentul este pe lipsa de predictibilitate a ceea ce urmează.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-negative-06-04",
+      "type": "perception",
+      "label": "nu înțeleg ce se întâmplă",
+      "parent": "mc21-perception-negative-06",
+      "description": "Citești momentul ca depășindu-ți înțelegerea imediată a logicii sau a cauzelor din spate. Accentul este pe dificultatea de a cuprinde sensul momentului.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive",
+      "type": "perception",
+      "label": "Pozitivă",
+      "parent": null,
+      "description": "",
+      "rank": {},
+      "archived": false,
+      "polarity": "positive"
+    },
+    {
+      "id": "mc21-perception-positive-01",
+      "type": "perception",
+      "label": "Siguranță",
+      "parent": "mc21-perception-positive",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-01-01",
+      "type": "perception",
+      "label": "sunt în siguranță",
+      "parent": "mc21-perception-positive-01",
+      "description": "Interpretezi situația ca lipsită de pericole majore pentru tine în acel moment. Spre deosebire de am sprijin, vizează absența amenințării, nu ajutorul venit din exterior.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-01-02",
+      "type": "perception",
+      "label": "sunt protejat",
+      "parent": "mc21-perception-positive-01",
+      "description": "Simți că există o barieră, o măsură sau o condiție care te apără de eventuale riscuri. Accentul este pe existența unui factor de protecție.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-01-03",
+      "type": "perception",
+      "label": "am sprijin",
+      "parent": "mc21-perception-positive-01",
+      "description": "Citești contextul ca oferindu-ți susținere sau ajutor în fața a ceea ce apare. Diferă de mediul e stabil prin faptul că pune accentul pe susținerea primită sau disponibilă.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-01-04",
+      "type": "perception",
+      "label": "mediul e stabil",
+      "parent": "mc21-perception-positive-01",
+      "description": "Interpretezi cadrul în care te afli ca fiind constant, așezat și fără mișcări bruște amenințătoare. Accentul este pe constanța cadrului exterior.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-02",
+      "type": "perception",
+      "label": "Dreptate și Respect",
+      "parent": "mc21-perception-positive",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-02-01",
+      "type": "perception",
+      "label": "sunt respectat",
+      "parent": "mc21-perception-positive-02",
+      "description": "Interpretezi modul în care ești privit sau abordat ca fiind plin de considerație. Spre deosebire de sunt apreciat corect, vizează respectul de bază acordat persoanei tale.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-02-02",
+      "type": "perception",
+      "label": "sunt apreciat corect",
+      "parent": "mc21-perception-positive-02",
+      "description": "Simți că valoarea sau contribuția ta este evaluată pe măsura reală. Accentul este pe justa evaluare, nu doar pe politețe sau respect formal.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-02-03",
+      "type": "perception",
+      "label": "efortul îmi e văzut",
+      "parent": "mc21-perception-positive-02",
+      "description": "Citești situația ca recunoscând munca sau strădania depusă de tine. Diferă de e corect ce se întâmplă prin faptul că se concentrează pe vizibilitatea efortului tău.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-02-04",
+      "type": "perception",
+      "label": "e corect ce se întâmplă",
+      "parent": "mc21-perception-positive-02",
+      "description": "Interpretezi desfășurarea sau decizia din context ca fiind dreaptă și echilibrată. Este o evaluare generală de corectitudine a situației.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-03",
+      "type": "perception",
+      "label": "Pierdere și Câștig",
+      "parent": "mc21-perception-positive",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-03-01",
+      "type": "perception",
+      "label": "câștig timp",
+      "parent": "mc21-perception-positive-03",
+      "description": "Citești situația ca adăugând timp disponibil sau reducând durata necesară. Spre deosebire de câștig energie, vizează resursa temporală.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-03-02",
+      "type": "perception",
+      "label": "câștig energie",
+      "parent": "mc21-perception-positive-03",
+      "description": "Interpretezi contextul ca aducând un plus de vitalitate sau resurse de acțiune. Accentul este pe creșterea energiei disponibile.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-03-03",
+      "type": "perception",
+      "label": "câștig o resursă",
+      "parent": "mc21-perception-positive-03",
+      "description": "Simți că obții un mijloc, un instrument, o informație sau un sprijin util. Este o formulare mai cuprinzătoare decât câștig timp sau câștig energie.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-03-04",
+      "type": "perception",
+      "label": "prind o oportunitate",
+      "parent": "mc21-perception-positive-03",
+      "description": "Citești situația ca pe o deschidere favorabilă sau o șansă de a obține un rezultat bun. Accentul este pe apariția unei deschideri favorabile în context.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-04",
+      "type": "perception",
+      "label": "Control",
+      "parent": "mc21-perception-positive",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-04-01",
+      "type": "perception",
+      "label": "am control",
+      "parent": "mc21-perception-positive-04",
+      "description": "Interpretezi situația ca fiind una pe care o poți dirija sau ține sub observație/reglare. Spre deosebire de pot gestiona, subliniază mai direct stăpânirea asupra cadrului.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-04-02",
+      "type": "perception",
+      "label": "pot gestiona",
+      "parent": "mc21-perception-positive-04",
+      "description": "Simți că ai capacitatea de a duce situația în mod practic și ordonat. Accentul este pe administrarea eficientă a ceea ce se întâmplă.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-04-03",
+      "type": "perception",
+      "label": "am pârghii aici",
+      "parent": "mc21-perception-positive-04",
+      "description": "Citești contextul ca oferindu-ți puncte de sprijin sau instrumente prin care poți influența rezultatul. Diferă de pot decide eu prin accentul pe mijloacele de influență disponibile.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-04-04",
+      "type": "perception",
+      "label": "pot decide eu",
+      "parent": "mc21-perception-positive-04",
+      "description": "Interpretezi situația ca permițându-ți să alegi direct cursul acțiunii. Accentul este pe libertatea de a lua o hotărâre proprie.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-05",
+      "type": "perception",
+      "label": "Apartenență",
+      "parent": "mc21-perception-positive",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-05-01",
+      "type": "perception",
+      "label": "sunt acceptat",
+      "parent": "mc21-perception-positive-05",
+      "description": "Interpretezi atitudinea din context ca primindu-te fără condiții sau respingeri. Spre deosebire de sunt conectat, vizează primirea și acordul de bază față de tine.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-05-02",
+      "type": "perception",
+      "label": "sunt conectat",
+      "parent": "mc21-perception-positive-05",
+      "description": "Simți o legătură vie, o apropiere sau o comunicare bună cu ceilalți în acel moment. Accentul este pe calitatea legăturii interpersonale.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-05-03",
+      "type": "perception",
+      "label": "sunt inclus",
+      "parent": "mc21-perception-positive-05",
+      "description": "Citești situația ca făcându-te parte integrantă din grup, decizie sau activitate. Diferă de sunt acceptat prin accentul pe participarea activă în cadrul comun.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-05-04",
+      "type": "perception",
+      "label": "sunt pe aceeași undă",
+      "parent": "mc21-perception-positive-05",
+      "description": "Interpretezi schimbul sau starea din interacțiune ca fiind în acord natural și armonie. Accentul este pe sincronizarea și compatibilitatea de moment.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-06",
+      "type": "perception",
+      "label": "Noutate",
+      "parent": "mc21-perception-positive",
+      "description": "",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-06-01",
+      "type": "perception",
+      "label": "înțeleg ce se întâmplă",
+      "parent": "mc21-perception-positive-06",
+      "description": "Interpretezi situația ca devenind inteligibilă și coerentă pentru tine. Spre deosebire de e previzibil, vizează înțelegerea prezentului, nu anticiparea viitorului.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-06-02",
+      "type": "perception",
+      "label": "e clar",
+      "parent": "mc21-perception-positive-06",
+      "description": "Citești elementele din context ca fiind limpezi, bine conturate și fără dubii. Accentul este pe limpezimea directă a situației.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-06-03",
+      "type": "perception",
+      "label": "e previzibil",
+      "parent": "mc21-perception-positive-06",
+      "description": "Interpretezi cursul lucrurilor ca fiind ușor de anticipat pe baza tiparelor cunoscute. Accentul este pe anticipabilitatea evoluției.",
+      "rank": {},
+      "archived": false
+    },
+    {
+      "id": "mc21-perception-positive-06-04",
+      "type": "perception",
+      "label": "are sens acum",
+      "parent": "mc21-perception-positive-06",
+      "description": "Simți că piesele se leagă și că situația capătă o logică sau o semnificație coerentă. Diferă de e clar prin accentul pe legătura de sens care se așază.",
+      "rank": {},
+      "archived": false
+    }
+  ]
+}
