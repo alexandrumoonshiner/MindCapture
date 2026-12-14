@@ -1,6 +1,135 @@
 {
   "format": "mindcapture-checkin-catalog-v1",
   "type": "checkin",
-  "version": "1.0",
-  "items": []
+  "version": "1.1",
+  "items": [
+    {
+      "id": "mc-checkin-001",
+      "label": "Trezire",
+      "description": "Observ cât de odihnit mă simt și câtă energie am în primele minute după trezire.",
+      "positiveMeaning": "M-am trezit deosebit de odihnit și am avut mai multă energie decât de obicei.",
+      "negativeMeaning": "M-am trezit mult mai obosit, mai tensionat sau cu mai puțină energie decât de obicei.",
+      "rank": 1,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "mc-checkin-002",
+      "label": "Trafic",
+      "description": "Urmăresc cum reacționez la întârzieri, greșeli sau gesturi ale celorlalți în trafic.",
+      "positiveMeaning": "Într-o situație care de obicei mă irită, mi-am păstrat calmul și am găsit o cale de a evita conflictul.",
+      "negativeMeaning": "Am reacționat impulsiv, cu o intensitate pe care situația din trafic nu o justifica.",
+      "rank": 2,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "mc-checkin-003",
+      "label": "Muncă",
+      "description": "Observ cum îmi gestionez sarcinile și cum mă simt când lucrez sub presiune.",
+      "positiveMeaning": "Am rezolvat mai mult decât reușesc de obicei într-o zi solicitantă și mi-am păstrat echilibrul.",
+      "negativeMeaning": "M-am simțit atât de copleșit sau de frustrat încât mi-a fost mult mai greu decât de obicei să avansez.",
+      "rank": 3,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "mc-checkin-004",
+      "label": "Interacțiuni sociale",
+      "description": "Îmi observ felul în care ascult, îmi exprim punctul de vedere și răspund celorlalți.",
+      "positiveMeaning": "Am reușit să clarific o neînțelegere dificilă sau să mă apropii de cineva mai mult decât mă așteptam.",
+      "negativeMeaning": "Am gestionat o discuție mai slab decât mi-aș fi dorit și am rămas cu un regret clar legat de reacția mea.",
+      "rank": 4,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "mc-checkin-005",
+      "label": "Autocontrol",
+      "description": "Observ ce fac între momentul în care simt un impuls și cel în care aleg cum să acționez.",
+      "positiveMeaning": "Am recunoscut un impuls căruia de obicei îi cedez, mi-am dat timp să decid și am acționat așa cum îmi propusesem.",
+      "negativeMeaning": "Am cedat unui impuls și am făcut ceva ce îmi propusesem în mod clar să evit.",
+      "rank": 5,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "mc-checkin-006",
+      "label": "Alimentație",
+      "description": "Urmăresc cum aleg ce și cât mănânc în raport cu foamea pe care o simt și cu obiectivele mele.",
+      "positiveMeaning": "Într-o situație în care îmi este de obicei greu să aleg, am decis conștient ce și cât să mănânc și mi-am respectat obiectivele.",
+      "negativeMeaning": "M-am abătut semnificativ de la obiectivele mele alimentare prin ce sau cât am mâncat.",
+      "rank": 6,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "mc-checkin-007",
+      "label": "Antrenament",
+      "description": "Observ cum mă simt în timpul efortului și cât de mulțumit sunt de felul în care m-am antrenat.",
+      "positiveMeaning": "M-am simțit deosebit de bine în timpul efortului sau am fost surprins de cât de mulțumit am plecat de la antrenament.",
+      "negativeMeaning": "Am simțit o frustrare neobișnuită în timpul antrenamentului sau am plecat mult mai nemulțumit decât de obicei.",
+      "rank": 7,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "mc-checkin-008",
+      "label": "Finalul zilei",
+      "description": "Observ cu ce stare rămân când privesc înapoi la ziua care se încheie.",
+      "positiveMeaning": "Închei ziua cu un sentiment de mulțumire și de echilibru mai puternic decât de obicei.",
+      "negativeMeaning": "Închei ziua mai nemulțumit sau mai tensionat decât de obicei și îmi este greu să mă liniștesc.",
+      "rank": 8,
+      "archived": false,
+      "created": "2026-12-14T00:00:00+02:00",
+      "monitoringPeriods": [
+        {
+          "from": "2026-12-14T00:00:00+02:00",
+          "to": null
+        }
+      ]
+    }
+  ]
 }
