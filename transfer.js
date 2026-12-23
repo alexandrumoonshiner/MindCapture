@@ -19,6 +19,7 @@ function validateRecords(r,{allowOpen=false}={}){
   events.set(e.id,e);const dims=new Set();
   for(const n of e.nodes){
    if(!obj(n)||!sid(n.id)||nodes.has(n.id)||!str(n.label)||!str(n.path)||!ts(n.created)||!(n.itemId===null||sid(n.itemId))||!(TYPES.includes(n.type)||(e.kind==='checkin'&&e.startType==='checkin_context'&&n.type==='checkin_context')))fail('Nod invalid sau duplicat.');
+   if(n.action==='hybrid_capture'&&(!['stimulus','perception'].includes(n.type)||!['positive','negative'].includes(n.polarity)||!sid(n.itemId)||!str(n.freeText)))fail('Captare hibridă invalidă.');
    nodes.add(n.id);
    if(e.kind==='flash'){const p=positions[n.position-1];if(!SPER.includes(n.type)||dims.has(n.type)||n.source!=='flash'||n.itemId!==null||!Number.isInteger(n.position)||!p||n.valence!==p[0]||n.intensity!==p[1]||n.polarity!==({0:'neutral',1:'positive','-1':'negative'})[n.valence])fail('Coordonată Flash invalidă.');dims.add(n.type);}
   }
